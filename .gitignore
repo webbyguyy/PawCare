@@ -1,0 +1,8 @@
+# Local environment values and secrets
+.env
+.env.*
+!.env.example
+
+# Vite build output and installed packages
+node_modules/
+dist/
